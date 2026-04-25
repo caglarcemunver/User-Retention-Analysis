@@ -1,4 +1,4 @@
-![Dashboard Preview](dashboard-preview.png)
+![Dashboard Preview](Dashboard-Preview.png)
 
 # User Retention & Cohort Analysis | Kullanıcı Tutma ve Kohort Analizi
 
